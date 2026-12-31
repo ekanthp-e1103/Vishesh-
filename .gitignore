@@ -1,0 +1,42 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Environments & secrets
+.env
+.env.*
+*.session
+*.session-journal
+cookies.txt
+
+# Runtime data & backups (Railway volume handles persistence)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+auth_backup.json
+auth_backup.json.tmp
+welcome_config.json
+welcome_config.json.tmp
+bot_info_config.json
+bot_info_config.json.tmp
+welcomed_users.json
+dm_users.json
+dm_users.tmp
+welcome_media/
+dm_downloads/
+audio_cache/
+thumb_*.jpg
+*.card.jpg
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
